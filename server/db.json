@@ -1,0 +1,28 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Nguyen Van A",
+      "age": 20,
+      "grade": "10A1"
+    },
+    {
+      "id": "2",
+      "name": "Tran Thi B",
+      "age": 21,
+      "grade": "11B2"
+    },
+    {
+      "id": "4",
+      "name": "Pham Thi D",
+      "age": 22,
+      "grade": "10A3"
+    },
+    {
+      "id": "3e7a",
+      "name": "abc jvff kkkkkk",
+      "age": 19,
+      "grade": "10A3"
+    }
+  ]
+}
